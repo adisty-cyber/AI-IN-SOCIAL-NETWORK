@@ -1,4 +1,6 @@
-# Deteksi Emosi dan Sentimen pada Komentar Media Sosial Berbahasa Indonesia
+# Deteksi Emosi pada Komentar Media Sosial Berbahasa Indonesia
+
+Proyek UAS Pengantar Kecerdasan Buatan (tema: AI in social network).
 
 ## Deskripsi
 Proyek ini bertujuan untuk mengklasifikasikan teks komentar media sosial berbahasa Indonesia ke dalam kategori emosi (`angry`, `fear`, `happy`, `love`, `sad`) serta klasifikasi kategori komentar **netral** dan **buruk** menggunakan pendekatan *Natural Language Processing* (TF-IDF) dengan algoritma **Naive Bayes**, **Logistic Regression**, dan **Support Vector Machine (SVM)**.
