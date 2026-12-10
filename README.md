@@ -3,13 +3,13 @@
 Proyek UAS Pengantar Kecerdasan Buatan (tema: AI in social network).
 
 ## Deskripsi
-Proyek ini bertujuan untuk mengklasifikasikan teks komentar media sosial berbahasa Indonesia ke dalam kategori emosi (`angry`, `fear`, `happy`, `love`, `sad`) serta klasifikasi kategori komentar **netral** dan **buruk** menggunakan pendekatan *Natural Language Processing* (TF-IDF) dengan algoritma **Naive Bayes**, **Logistic Regression**, dan **Support Vector Machine (SVM)**.
+Proyek ini bertujuan untuk mengklasifikasikan teks komentar media sosial berbahasa Indonesia ke dalam kategori emosi (`angry`, `fear`, `happy`, `love`, `sad`) serta identifikasi komentar **netral** dan **buruk** menggunakan pendekatan *Natural Language Processing* (TF-IDF) dengan algoritma **Naive Bayes**, **Logistic Regression**, dan **Support Vector Machine (SVM)**.
 
 ## Struktur Proyek
+* `.gitignore` — Pengaturan file yang diabaikan oleh Git.
+* `README.md` — Dokumentasi utama proyek dan panduan penggunaan.
 * `app.py` — Aplikasi antarmuka web interaktif berbasis Streamlit untuk demo prediksi.
-* `src/train.py` — Skrip utama pelatihan dan evaluasi model deteksi emosi.
-* `klasifikasi_netral_buruk.py` — Skrip pemrosesan dan klasifikasi komentar kategori netral dan buruk *(sesuaikan dengan nama file aslimu)*.
-* `data/deteksi_emosi.csv` — Dataset komentar media sosial berbahasa Indonesia.
+* `latih model.txt` — Catatan dan skrip referensi pelatihan model.
 * `requirements.txt` — Daftar pustaka (*library*) Python yang dibutuhkan.
 
 ## Cara Menjalankan
@@ -22,14 +22,13 @@ streamlit run app.py           # demo
 ```
 
 ## Dataset
-Dataset utama tersimpan pada `data/deteksi_emosi.csv` yang terdiri dari kumpulan teks/komentar media sosial berbahasa Indonesia beserta kategori label emosi (`angry`, `fear`, `happy`, `love`, `sad`) serta identifikasi komentar **netral** dan **buruk**.
+Dataset utama tersimpan pada `data/deteksi_emosi.csv` yang terdiri dari kumpulan teks/komentar media sosial berbahasa Indonesia beserta kategori label emosi (`angry`, `fear`, `happy`, `love`, `sad`) serta dukungan identifikasi komentar **netral** dan **buruk**.
 
-**Sumber & Pembuatan Data:**
-* **Generasi Awal (Sintetis):** Sebagian besar data awal dihasilkan menggunakan bantuan AI (Claude AI) untuk mencakup berbagai variasi ekspresi emosi dan sentimen.
-* **Pengayaan Manual:** Dataset kemudian ditambahkan dan disesuaikan secara manual dengan kosakata, gaya bahasa sehari-hari, serta ungkapan populer berbahasa Indonesia agar model lebih akurat mengenali konteks percakapan lokal.
+**Sumber & Proses Penyiapan Data:**
+* **Generasi Awal (Sintetis):** Sebagian besar data awal dihasilkan menggunakan bantuan AI (Claude AI) untuk mencakup berbagai variasi ekspresi emosi.
+* **Pembersihan & Pengayaan Manual:** Dataset dibersihkan dan disesuaikan secara manual dengan kosakata, gaya bahasa sehari-hari, serta ungkapan populer berbahasa Indonesia agar model lebih akurat mengenali konteks percakapan lokal.
 
-## Hasil Evaluasi Model
-Berikut adalah perbandingan performa pengujian model pada dataset utama:
+## Hasil
 
 | Model | Accuracy | Macro F1 |
 | :--- | :---: | :---: |
@@ -37,15 +36,14 @@ Berikut adalah perbandingan performa pengujian model pada dataset utama:
 | Logistic Regression | 0.467 | 0.449 |
 | SVM | 0.467 | 0.449 |
 
-## Etika & Batasan
+## Etika
 Model ini hanya memperkirakan kecenderungan emosi dan kategori komentar berdasarkan pola teks, bukan membaca perasaan atau maksud asli seseorang secara mutlak. Hasil prediksinya memiliki kemungkinan meleset.
 
 ## Anggota Kelompok
-* **Adistya Trias Romadhona** (21108052610001)
-* **Amel Galuh Lukhita** (21108052610012)
-* **Aziz Sugiyantoro Putro** (21108052610022)
-* **Chelsea Novita Aulia** (21108052610029)
- 
+* Adistya Trias Romadhona (21108052610001)
+* Amel Galuh Lukhita (21108052610012)
+* Aziz Sugiyantoro Putro (21108052610022)
+* Chelsea Novita Aulia (21108052610029)
 
 
 
