@@ -13,7 +13,6 @@ Proyek ini bertujuan untuk mengklasifikasikan teks komentar media sosial berbaha
 * `requirements.txt` — Daftar pustaka (*library*) Python yang dibutuhkan.
 
 ## Cara Menjalankan
-## Cara Menjalankan
 ```bash
 python -m venv venv
 venv\Scripts\activate          # Mac/Linux: source venv/bin/activate
