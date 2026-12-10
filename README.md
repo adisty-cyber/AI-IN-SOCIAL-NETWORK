@@ -16,7 +16,7 @@ streamlit run app.py           # demo
 ```
 
 ## Dataset
-Dataset utama tersimpan pada `data/deteksi emosi.csv` yang terdiri dari kumpulan teks/komentar media sosial berbahasa Indonesia beserta 5 kategori label emosi (`angry`, `fear`, `happy`, `love`, `sad`).
+Dataset utamaa tersimpan pada `data/deteksi emosi.csv` yang terdiri dari kumpulan teks/komentar media sosial berbahasa Indonesia beserta 5 kategori label emosi (`angry`, `fear`, `happy`, `love`, `sad`).
 
 **Sumber & Pembuatan Data:**
 - Generasi Awal (Sintetis): Sebagian besar data awal dihasilkan menggunakan bantuan AI (Claude AI) untuk mencakup berbagai variasi ekspresi emosi.
