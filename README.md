@@ -51,7 +51,7 @@ Berikut adalah perbandingan performa pengujian model pada dataset utama:
 | SVM | 0.467 | 0.449 |
 
 ## Etika & Batasan
-Model ini hanya memperkirakan kecenderungan emosi dan kategori komentar berdasarkan pola teks, bukan membaca perasaan atau maksud asli seseorang secara mutlak. Hasil prediksinya memiliki kemungkinan meleset, terutama pada kalimat sarkasme atau bahasa gaul baru.
+Model ini hanya memperkirakan kecenderungan emosi dan kategori komentar berdasarkan pola teks, bukan membaca perasaan atau maksud asli seseorang secara mutlak. Hasil prediksinya memiliki kemungkinan meleset.
 
 ## Anggota Kelompok
 * **Adistya Trias Romadhona** (21108052610001)
