@@ -11,28 +11,11 @@ Proyek ini bertujuan untuk mengklasifikasikan teks komentar media sosial berbaha
 * `requirements.txt` — Daftar pustaka (*library*) Python yang dibutuhkan.
 
 ## Cara Menjalankan
-1. Buat dan aktifkan *virtual environment*:
-   ```bash
-   python -m venv venv
-   venv\Scripts\activate          # Untuk Windows
-   # source venv/bin/activate     # Untuk Mac/Linux
-   ```
-2. Instal seluruh *library* yang diperlukan:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Jalankan pelatihan model utama:
-   ```bash
-   python src/train.py
-   ```
-4. Jalankan skrip klasifikasi komentar netral & buruk:
-   ```bash
-   python klasifikasi_netral_buruk.py
-   ```
-5. Jalankan demo antarmuka aplikasi:
-   ```bash
-   streamlit run app.py
-   ```
+python -m venv venv
+venv\Scripts\activate          # Mac/Linux: source venv/bin/activate
+pip install -r requirements.txt
+python src/train.py            # melatih model
+streamlit run app.py           # demo
 
 ## Dataset
 Dataset utama tersimpan pada `data/deteksi_emosi.csv` yang terdiri dari kumpulan teks/komentar media sosial berbahasa Indonesia beserta kategori label emosi (`angry`, `fear`, `happy`, `love`, `sad`) serta identifikasi komentar **netral** dan **buruk**.
